@@ -1,4 +1,5 @@
 {
+"17.159.18.0/24": {"asn": "AS714", "city": "德里", "city_en": "Delhi", "continent_code": "AS", "country": "印度", "country_code": "IN", "country_en": "India", "date": "2026-12-04", "isp": "Apple Inc.", "region": "德里", "region_en": "Delhi"},
 "17.248.131.0/24": {"asn": "AS714", "city": "达拉斯", "city_en": "Dallas", "continent_code": "NA", "country": "美国", "country_code": "US", "country_en": "United States", "date": "2026-11-20", "isp": "Apple Inc.", "region": "得克萨斯州", "region_en": "Texas"},
 "17.248.134.0/24": {"asn": "AS714", "city": "亚特兰大", "city_en": "Atlanta", "continent_code": "NA", "country": "美国", "country_code": "US", "country_en": "United States", "date": "2026-11-20", "isp": "Apple Inc.", "region": "佐治亚州", "region_en": "Georgia"},
 "17.248.136.0/24": {"asn": "AS714", "city": "亚特兰大", "city_en": "Atlanta", "continent_code": "NA", "country": "美国", "country_code": "US", "country_en": "United States", "date": "2026-11-20", "isp": "Apple Inc.", "region": "佐治亚州", "region_en": "Georgia"},

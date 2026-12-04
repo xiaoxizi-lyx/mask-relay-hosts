@@ -1,7 +1,6 @@
-# BEGIN mask-relay-hosts CL (Chile, Akamai) 15/15 IPs
+# BEGIN mask-relay-hosts CL (Chile, Akamai) 14/14 IPs
 # https://github.com/xiaoxizi-lyx/mask-relay-hosts
 172.224.71.131 mask.icloud.com mask-h2.icloud.com
-172.224.71.132 mask.icloud.com mask-h2.icloud.com
 172.224.71.133 mask.icloud.com mask-h2.icloud.com
 172.224.71.134 mask.icloud.com mask-h2.icloud.com
 172.224.145.131 mask.icloud.com mask-h2.icloud.com

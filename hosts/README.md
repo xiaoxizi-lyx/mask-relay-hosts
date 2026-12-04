@@ -1,6 +1,6 @@
 # 分组索引 / Group index
 
-数据 Data：TUM 扫描 2026-11-24（保留窗口 window：2026-11-24、2026-11-17、2026-11-10、2026-11-03）
+数据 Data：TUM 扫描 2026-12-01（保留窗口 window：2026-12-01、2026-11-24、2026-11-17、2026-11-10）
 
 每个 hosts 文件最多 24 个 IP（在城市和 /24 之间平均挑选）；`ip-list` 为该组全部 IP。
 Each hosts file holds at most 24 IPs (spread across cities and /24s); `ip-list` has every IP of the group.
@@ -10,9 +10,9 @@ Each hosts file holds at most 24 IPs (spread across cities and /24s); `ip-list` 
 | **HK** | 🇭🇰 香港 Hong Kong | Akamai + Apple | 香港 Hong Kong、将军澳 Tseung Kwan O | 24 / 46 | [dnsmasq](dnsmasq/HK.conf) · [mihomo](mihomo/HK.yaml) · [Windows](windows/HK.txt) · [macOS](macos/HK.txt) · [IP](ip-list/HK.txt) |
 | **HK-Akamai** | 🇭🇰 香港 Hong Kong | Akamai | 将军澳 Tseung Kwan O | 9 / 9 | [dnsmasq](dnsmasq/HK-Akamai.conf) · [mihomo](mihomo/HK-Akamai.yaml) · [Windows](windows/HK-Akamai.txt) · [macOS](macos/HK-Akamai.txt) · [IP](ip-list/HK-Akamai.txt) |
 | **HK-Apple** | 🇭🇰 香港 Hong Kong | Apple | 香港 Hong Kong | 24 / 37 | [dnsmasq](dnsmasq/HK-Apple.conf) · [mihomo](mihomo/HK-Apple.yaml) · [Windows](windows/HK-Apple.txt) · [macOS](macos/HK-Apple.txt) · [IP](ip-list/HK-Apple.txt) |
-| **IN** | 🇮🇳 印度 India | Akamai + Apple | 孟买 Mumbai、金奈 Chennai、新德里 New Delhi | 24 / 75 | [dnsmasq](dnsmasq/IN.conf) · [mihomo](mihomo/IN.yaml) · [Windows](windows/IN.txt) · [macOS](macos/IN.txt) · [IP](ip-list/IN.txt) |
-| **IN-Akamai** | 🇮🇳 印度 India | Akamai | 孟买 Mumbai、新德里 New Delhi、金奈 Chennai | 24 / 53 | [dnsmasq](dnsmasq/IN-Akamai.conf) · [mihomo](mihomo/IN-Akamai.yaml) · [Windows](windows/IN-Akamai.txt) · [macOS](macos/IN-Akamai.txt) · [IP](ip-list/IN-Akamai.txt) |
-| **IN-Apple** | 🇮🇳 印度 India | Apple | 孟买 Mumbai、金奈 Chennai | 22 / 22 | [dnsmasq](dnsmasq/IN-Apple.conf) · [mihomo](mihomo/IN-Apple.yaml) · [Windows](windows/IN-Apple.txt) · [macOS](macos/IN-Apple.txt) · [IP](ip-list/IN-Apple.txt) |
+| **IN** | 🇮🇳 印度 India | Akamai + Apple | 德里 Delhi、孟买 Mumbai、金奈 Chennai、新德里 New Delhi | 24 / 76 | [dnsmasq](dnsmasq/IN.conf) · [mihomo](mihomo/IN.yaml) · [Windows](windows/IN.txt) · [macOS](macos/IN.txt) · [IP](ip-list/IN.txt) |
+| **IN-Akamai** | 🇮🇳 印度 India | Akamai | 孟买 Mumbai、新德里 New Delhi、金奈 Chennai | 24 / 52 | [dnsmasq](dnsmasq/IN-Akamai.conf) · [mihomo](mihomo/IN-Akamai.yaml) · [Windows](windows/IN-Akamai.txt) · [macOS](macos/IN-Akamai.txt) · [IP](ip-list/IN-Akamai.txt) |
+| **IN-Apple** | 🇮🇳 印度 India | Apple | 德里 Delhi、孟买 Mumbai、金奈 Chennai | 24 / 24 | [dnsmasq](dnsmasq/IN-Apple.conf) · [mihomo](mihomo/IN-Apple.yaml) · [Windows](windows/IN-Apple.txt) · [macOS](macos/IN-Apple.txt) · [IP](ip-list/IN-Apple.txt) |
 | **JP** | 🇯🇵 日本 Japan | Akamai + Apple | 大阪 Osaka、东京 Tokyo、茨木 Ibaraki | 24 / 166 | [dnsmasq](dnsmasq/JP.conf) · [mihomo](mihomo/JP.yaml) · [Windows](windows/JP.txt) · [macOS](macos/JP.txt) · [IP](ip-list/JP.txt) |
 | **JP-Akamai** | 🇯🇵 日本 Japan | Akamai | 大阪 Osaka、东京 Tokyo、茨木 Ibaraki | 24 / 109 | [dnsmasq](dnsmasq/JP-Akamai.conf) · [mihomo](mihomo/JP-Akamai.yaml) · [Windows](windows/JP-Akamai.txt) · [macOS](macos/JP-Akamai.txt) · [IP](ip-list/JP-Akamai.txt) |
 | **JP-Apple** | 🇯🇵 日本 Japan | Apple | 大阪 Osaka、东京 Tokyo | 24 / 57 | [dnsmasq](dnsmasq/JP-Apple.conf) · [mihomo](mihomo/JP-Apple.yaml) · [Windows](windows/JP-Apple.txt) · [macOS](macos/JP-Apple.txt) · [IP](ip-list/JP-Apple.txt) |
@@ -58,7 +58,7 @@ Each hosts file holds at most 24 IPs (spread across cities and /24s); `ip-list` 
 | **BR** | 🇧🇷 巴西 Brazil | Akamai + Apple | 圣保罗 São Paulo、里约热内卢 Rio de Janeiro、库里蒂巴 Curitiba、巴西利亚 Brasília、阿雷格里港 Porto Alegre、福塔莱萨 Fortaleza | 24 / 78 | [dnsmasq](dnsmasq/BR.conf) · [mihomo](mihomo/BR.yaml) · [Windows](windows/BR.txt) · [macOS](macos/BR.txt) · [IP](ip-list/BR.txt) |
 | **BR-Akamai** | 🇧🇷 巴西 Brazil | Akamai | 里约热内卢 Rio de Janeiro、库里蒂巴 Curitiba、巴西利亚 Brasília、阿雷格里港 Porto Alegre、圣保罗 São Paulo、福塔莱萨 Fortaleza | 24 / 54 | [dnsmasq](dnsmasq/BR-Akamai.conf) · [mihomo](mihomo/BR-Akamai.yaml) · [Windows](windows/BR-Akamai.txt) · [macOS](macos/BR-Akamai.txt) · [IP](ip-list/BR-Akamai.txt) |
 | **BR-Apple** | 🇧🇷 巴西 Brazil | Apple | 圣保罗 São Paulo | 24 / 24 | [dnsmasq](dnsmasq/BR-Apple.conf) · [mihomo](mihomo/BR-Apple.yaml) · [Windows](windows/BR-Apple.txt) · [macOS](macos/BR-Apple.txt) · [IP](ip-list/BR-Apple.txt) |
-| **CL** | 🇨🇱 智利 Chile | Akamai | 圣地亚哥 Santiago | 15 / 15 | [dnsmasq](dnsmasq/CL.conf) · [mihomo](mihomo/CL.yaml) · [Windows](windows/CL.txt) · [macOS](macos/CL.txt) · [IP](ip-list/CL.txt) |
+| **CL** | 🇨🇱 智利 Chile | Akamai | 圣地亚哥 Santiago | 14 / 14 | [dnsmasq](dnsmasq/CL.conf) · [mihomo](mihomo/CL.yaml) · [Windows](windows/CL.txt) · [macOS](macos/CL.txt) · [IP](ip-list/CL.txt) |
 | **CO** | 🇨🇴 哥伦比亚 Colombia | Akamai | 波哥大 Bogotá | 8 / 8 | [dnsmasq](dnsmasq/CO.conf) · [mihomo](mihomo/CO.yaml) · [Windows](windows/CO.txt) · [macOS](macos/CO.txt) · [IP](ip-list/CO.txt) |
 | **AU** | 🇦🇺 澳大利亚 Australia | Akamai + Apple | 悉尼 Sydney、墨尔本 Melbourne、珀斯 Perth、布里斯班 Brisbane | 24 / 48 | [dnsmasq](dnsmasq/AU.conf) · [mihomo](mihomo/AU.yaml) · [Windows](windows/AU.txt) · [macOS](macos/AU.txt) · [IP](ip-list/AU.txt) |
 | **AU-Akamai** | 🇦🇺 澳大利亚 Australia | Akamai | 悉尼 Sydney、墨尔本 Melbourne、珀斯 Perth、布里斯班 Brisbane | 24 / 34 | [dnsmasq](dnsmasq/AU-Akamai.conf) · [mihomo](mihomo/AU-Akamai.yaml) · [Windows](windows/AU-Akamai.txt) · [macOS](macos/AU-Akamai.txt) · [IP](ip-list/AU-Akamai.txt) |

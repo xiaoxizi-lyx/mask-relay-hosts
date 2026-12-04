@@ -1,5 +1,7 @@
-# BEGIN mask-relay-hosts IN-Apple (India, Apple) 22/22 IPs
+# BEGIN mask-relay-hosts IN-Apple (India, Apple) 24/24 IPs
 # https://github.com/xiaoxizi-lyx/mask-relay-hosts
+17.159.18.75 mask.icloud.com mask-h2.icloud.com
+17.159.18.76 mask.icloud.com mask-h2.icloud.com
 17.248.153.66 mask.icloud.com mask-h2.icloud.com
 17.248.153.67 mask.icloud.com mask-h2.icloud.com
 17.248.153.68 mask.icloud.com mask-h2.icloud.com
