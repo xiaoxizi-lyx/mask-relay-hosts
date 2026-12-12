@@ -1,4 +1,4 @@
-# BEGIN mask-relay-hosts BR (Brazil, Akamai+Apple) 24/78 IPs
+# BEGIN mask-relay-hosts BR (Brazil, Akamai+Apple) 24/79 IPs
 # https://github.com/xiaoxizi-lyx/mask-relay-hosts
 17.250.104.14 mask.icloud.com mask-h2.icloud.com
 17.250.104.15 mask.icloud.com mask-h2.icloud.com

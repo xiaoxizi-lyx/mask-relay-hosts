@@ -1,5 +1,6 @@
-# BEGIN mask-relay-hosts CH (Switzerland, Akamai) 10/10 IPs
+# BEGIN mask-relay-hosts CH (Switzerland, Akamai) 11/11 IPs
 # https://github.com/xiaoxizi-lyx/mask-relay-hosts
+172.224.55.3 mask.icloud.com mask-h2.icloud.com
 172.224.55.4 mask.icloud.com mask-h2.icloud.com
 172.224.55.5 mask.icloud.com mask-h2.icloud.com
 172.224.55.6 mask.icloud.com mask-h2.icloud.com
