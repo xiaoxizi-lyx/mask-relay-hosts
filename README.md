@@ -4,6 +4,8 @@
 
 把 iCloud 专用代理（Private Relay）的入口域名 `mask.icloud.com`、`mask-h2.icloud.com` **固定解析到指定地区的入口节点**，不再受 Route 53 调度漂移或故障影响。
 
+[mask-relay-egress](https://github.com/xiaoxizi-lyx/mask-relay-egress) 每天归档 Apple 公布的**出口 IP 网段**，列出新增、移除的网段及位置变化。
+
 Apple 用 Route 53 按用户所在网络分配入口节点，有时会把整个地区的用户调到别处。例如 2026-10-13 香港的 Apple 入口节点曾被临时撤出调度：港澳和中国大陆用户被随机分到孟买、日本、韩国、美西等地；两天后才恢复。期间香港的服务器一直在线，只是解析不到。用本仓库的 hosts，把这两个域名直接指向你想用的入口节点即可。
 
 ## 快速开始
@@ -84,6 +86,8 @@ nslookup -type=AAAA mask.icloud.com 192.168.1.1
 ## English
 
 Pin the iCloud Private Relay ingress hostnames `mask.icloud.com` and `mask-h2.icloud.com` to **ingress nodes in a region of your choice**, so you are no longer affected by Route 53 steering drift or outages.
+
+[mask-relay-egress](https://github.com/xiaoxizi-lyx/mask-relay-egress) archives Apple's **egress IP ranges** daily and lists additions, removals, and location changes.
 
 Route 53 assigns ingress nodes by client network and sometimes moves a whole region elsewhere. On 2026-10-13, for example, Apple's Hong Kong ingress nodes were temporarily taken out of rotation, and clients in Hong Kong, Macau and mainland China were spread across Mumbai, Japan, Korea and the US West Coast for two days, even though the Hong Kong servers stayed online.
 
