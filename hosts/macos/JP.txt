@@ -1,4 +1,4 @@
-# BEGIN mask-relay-hosts JP (Japan, Akamai+Apple) 24/166 IPs
+# BEGIN mask-relay-hosts JP (Japan, Akamai+Apple) 24/165 IPs
 # https://github.com/xiaoxizi-lyx/mask-relay-hosts
 17.248.161.68 mask.icloud.com mask-h2.icloud.com
 17.248.161.69 mask.icloud.com mask-h2.icloud.com

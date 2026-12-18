@@ -1,4 +1,4 @@
-# BEGIN mask-relay-hosts SG (Singapore, Akamai+Apple) 24/30 IPs
+# BEGIN mask-relay-hosts SG (Singapore, Akamai+Apple) 24/29 IPs
 # https://github.com/xiaoxizi-lyx/mask-relay-hosts
 17.248.154.174 mask.icloud.com mask-h2.icloud.com
 17.248.164.196 mask.icloud.com mask-h2.icloud.com
@@ -22,6 +22,6 @@
 172.224.26.141 mask.icloud.com mask-h2.icloud.com
 172.224.26.143 mask.icloud.com mask-h2.icloud.com
 172.224.26.144 mask.icloud.com mask-h2.icloud.com
-172.224.26.147 mask.icloud.com mask-h2.icloud.com
 172.224.26.150 mask.icloud.com mask-h2.icloud.com
+172.224.26.153 mask.icloud.com mask-h2.icloud.com
 # END mask-relay-hosts SG

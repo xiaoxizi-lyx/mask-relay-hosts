@@ -1,4 +1,4 @@
-# BEGIN mask-relay-hosts SG-Akamai (Singapore, Akamai) 17/17 IPs
+# BEGIN mask-relay-hosts SG-Akamai (Singapore, Akamai) 16/16 IPs
 # https://github.com/xiaoxizi-lyx/mask-relay-hosts
 172.224.26.134 mask.icloud.com mask-h2.icloud.com
 172.224.26.136 mask.icloud.com mask-h2.icloud.com
@@ -9,7 +9,6 @@
 172.224.26.141 mask.icloud.com mask-h2.icloud.com
 172.224.26.143 mask.icloud.com mask-h2.icloud.com
 172.224.26.144 mask.icloud.com mask-h2.icloud.com
-172.224.26.147 mask.icloud.com mask-h2.icloud.com
 172.224.26.150 mask.icloud.com mask-h2.icloud.com
 172.224.26.153 mask.icloud.com mask-h2.icloud.com
 172.224.26.154 mask.icloud.com mask-h2.icloud.com
