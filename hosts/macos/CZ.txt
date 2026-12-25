@@ -1,7 +1,6 @@
-# BEGIN mask-relay-hosts CZ (Czechia, Akamai) 12/12 IPs
+# BEGIN mask-relay-hosts CZ (Czechia, Akamai) 11/11 IPs
 # https://github.com/xiaoxizi-lyx/mask-relay-hosts
 172.224.37.131 mask.icloud.com mask-h2.icloud.com
-172.224.37.132 mask.icloud.com mask-h2.icloud.com
 172.224.37.133 mask.icloud.com mask-h2.icloud.com
 172.224.37.134 mask.icloud.com mask-h2.icloud.com
 172.224.37.135 mask.icloud.com mask-h2.icloud.com

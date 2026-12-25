@@ -10,18 +10,18 @@
 17.250.80.197 mask.icloud.com mask-h2.icloud.com
 17.250.80.198 mask.icloud.com mask-h2.icloud.com
 17.250.80.199 mask.icloud.com mask-h2.icloud.com
+17.250.80.200 mask.icloud.com mask-h2.icloud.com
+17.250.80.201 mask.icloud.com mask-h2.icloud.com
 17.250.83.186 mask.icloud.com mask-h2.icloud.com
 17.250.83.187 mask.icloud.com mask-h2.icloud.com
 17.250.83.188 mask.icloud.com mask-h2.icloud.com
 17.250.83.189 mask.icloud.com mask-h2.icloud.com
 17.250.83.194 mask.icloud.com mask-h2.icloud.com
 17.250.83.195 mask.icloud.com mask-h2.icloud.com
+17.250.83.196 mask.icloud.com mask-h2.icloud.com
+17.250.83.197 mask.icloud.com mask-h2.icloud.com
 17.252.62.2 mask.icloud.com mask-h2.icloud.com
 17.252.62.4 mask.icloud.com mask-h2.icloud.com
 17.252.62.5 mask.icloud.com mask-h2.icloud.com
 17.252.62.6 mask.icloud.com mask-h2.icloud.com
-17.252.62.7 mask.icloud.com mask-h2.icloud.com
-17.252.62.8 mask.icloud.com mask-h2.icloud.com
-17.252.62.9 mask.icloud.com mask-h2.icloud.com
-17.252.62.10 mask.icloud.com mask-h2.icloud.com
 # END mask-relay-hosts GB
